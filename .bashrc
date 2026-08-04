@@ -21,7 +21,7 @@ BASH_PREEXEC_SRC="$HOME/soft/bash-preexec/bash-preexec.sh"
 #[[ -t 0 ]] && eval "$(atuin pty-proxy init bash)" 2>/dev/null || :
 [[ -t 0 ]] && eval "$(atuin init bash)" 2>/dev/null || :
 
-[ -x "$HOMEBREW_PREFIX/share/forgit/forgit.plugin.sh" ] && source "$HOMEBREW_PREFIX/share/forgit/forgit.plugin.sh"
+#[ -x "$HOMEBREW_PREFIX/share/forgit/forgit.plugin.sh" ] && source "$HOMEBREW_PREFIX/share/forgit/forgit.plugin.sh"
 
 #000_bash_completion_compat.bash
 #aria2c
@@ -31,6 +31,7 @@ BASH_PREEXEC_SRC="$HOME/soft/bash-preexec/bash-preexec.sh"
 #gapplication
 #gdbus
 #gio
+#git-forgit
 #git-prompt.sh
 #gresource
 #gsettings
@@ -48,7 +49,6 @@ homebrew_bash_completions=$(cat - <<EOF
 atuin
 aws_bash_completer
 git-completion.bash
-git-forgit
 git-lfs
 kubectl
 kubectx
