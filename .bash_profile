@@ -64,6 +64,9 @@ export IK8S_ENVS_PATH="$HOME/ik8s-envs"
 # https://gitlab.nebius.dev/nebius/nebo/-/blob/d2f54c59b94feeb43ed9505f604effa59ff8d58a/nobi/serverinfra/setup-templates/Makefile#L28
 export ENVS_DIR="$HOME/ik8s-envs"
 
+# ik8s-envs/templates/render.sh
+export NEBO_ROOT="$HOME/nebo"
+
 # mk8s
 # https://docs.nebius.dev/en/mk8s/how-to/develop/getting-started
 export NEBO="$HOME/nebo"
@@ -80,16 +83,20 @@ export PATH="${KREW_ROOT:-$HOME/.krew}/bin:$PATH"
 
 #export PATH="$HOME/nebo/k8s/bin/tools/darwin-arm64:$PATH"
 
-alias sshi="ssh -o IdentitiesOnly=yes -i ~/.ssh/id_ed25519"
-alias awsnn="aws --profile=aws_noc_nebius"
-alias kk=kubectl
-
 # https://docs.nebius.dev/en/mk8s/tools/shell-aliases
 alias npcl="NPC_OVERRIDE_RESOLVERS='nebius.mk8s.*=localhost:30080' npc --profile testing --skip-tls-verification"
 alias npct="npc --profile testing"
 alias npcp="npc --profile prod"
 alias npctd="npc --profile testing-duty"
 alias npcpd="npc --profile prod-duty"
+
+# local
+# Enable aliases for non-interactive login mode
+shopt -s expand_aliases
+
+alias sshi="ssh -o IdentitiesOnly=yes -i ~/.ssh/id_ed25519"
+alias awsnn="aws --profile=aws_noc_nebius"
+alias kk=kubectl
 
 # /Nebius
 
