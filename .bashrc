@@ -18,6 +18,8 @@ BASH_PREEXEC_SRC="$HOME/soft/bash-preexec/bash-preexec.sh"
 
 [[ -e ~/.bashrc.local ]] && . ~/.bashrc.local
 
+[[ -t 0 ]] && source <(netbox2pillar completion bash)
+
 #[[ -t 0 ]] && eval "$(atuin pty-proxy init bash)" 2>/dev/null || :
 [[ -t 0 ]] && eval "$(atuin init bash)" 2>/dev/null || :
 
