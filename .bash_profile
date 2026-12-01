@@ -53,6 +53,10 @@ export TG_TF_PATH=terraform
 
 # Nebius
 
+# devtools
+# https://nebius.slack.com/archives/C05E0BBBSGY/p1788187472142609
+export BAZEL_MIAMID_DISABLE=true
+
 # common
 # The next line updates PATH for Nebius Private CLI.
 if [ -f "$HOME/.config/newbius/path.bash.inc" ]; then source "$HOME/.config/newbius/path.bash.inc"; fi
