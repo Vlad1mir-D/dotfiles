@@ -8,8 +8,8 @@ if [[ $- == *i* && -z "${__BASH_PROFILE_SOURCED:-}" && -e ~/.bash_profile ]]; th
   unset __BASHRC_LOADING_PROFILE
 fi
 
-#BASH_PREEXEC_SRC="/opt/homebrew/etc/profile.d/bash-preexec.sh"
-BASH_PREEXEC_SRC="$HOME/soft/bash-preexec/bash-preexec.sh"
+BASH_PREEXEC_SRC="/opt/homebrew/etc/profile.d/bash-preexec.sh"
+#BASH_PREEXEC_SRC="$HOME/soft/bash-preexec/bash-preexec.sh"
 [ -f "${BASH_PREEXEC_SRC}" ] && . "${BASH_PREEXEC_SRC}"
 
 # https://github.com/akinomyoga/ble.sh#13-set-up-bashrc
