@@ -3,6 +3,11 @@ __BASH_PROFILE_SOURCED=1
 
 # Common
 
+# Keep other shell tools private while loading Claude Code model flags.
+claude() {
+	/usr/bin/env -u DISABLE_TELEMETRY -u DO_NOT_TRACK /opt/homebrew/bin/claude "$@"
+}
+
 # https://github.com/orgs/Homebrew/discussions/6798#discussioncomment-16604536
 #export DYLD_LIBRARY_PATH="/opt/homebrew/opt/expat/lib"
 
