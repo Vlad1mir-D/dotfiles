@@ -100,7 +100,7 @@ alias npctd="npc --profile testing-duty"
 alias npcpd="npc --profile prod-duty"
 
 # netinfra
-export NETBOX2PILLAR_PILLAR_ROOT="$HOME/nebo/netinfra/salt/pillar"
+export NETBOX2PILLAR_PILLAR_ROOT="$HOME/nebo/netinfra/configs/salt/pillar"
 
 # local
 # Enable aliases for non-interactive login mode
